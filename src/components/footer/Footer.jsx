@@ -3,6 +3,7 @@ import {Search} from "lucide-react";
 import {UserRound} from "lucide-react";
 import {PhoneCall} from "lucide-react";
 import { useState } from "react";
+import { NavLink } from "react-router-dom";
 
 function Footer(){
     const [lang, setLang] = useState("EN");
@@ -18,9 +19,9 @@ function Footer(){
                     <p>© 2024-2026. All rights reserved</p>
                 </div>
                 <div className="flex ml-130 gap-3">
-                    <a href="#" className="text-black hover:underline">Shop</a>
-                    <a href="#" className="text-black hover:underline">About</a>
-                    <a href="#" className="text-black hover:underline">Contact us</a>
+                    <NavLink to="/menu" className="hover:underline text-black">Shop</NavLink>
+                    <a href="#about" className="text-black hover:underline">About</a>
+                    <NavLink to="/contact" className="hover:underline text-black">Contact Us</NavLink>
                    
                 </div>
                 <div className="flex items-center gap-4 shrink-0 whitespace-nowrap">

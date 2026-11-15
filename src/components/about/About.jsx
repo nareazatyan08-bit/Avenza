@@ -3,12 +3,12 @@ import Avenza from "/images/Avenza.png";
 function About() {
 
   return (
-  <div id="about" className=" scroll-mt-24 bg-[#F5EFE6] w-full h-120 mt-20">
+  <div id="about" className=" scroll-mt-24 bg-[#F5EFE6] w-full h-120 mt-20 mb-7">
 
   <div className="flex items-center h-full">
     <img
       src={Avenza}
-      className="w-[40%] h-[480px] ml-10 object-cover object-top ml-10"
+      className="w-[40%] h-[480px] ml-10 object-cover object-top"
     />
 
     <div className="ml-auto mr-16 w-[50%]">

@@ -3,14 +3,15 @@ import { NavLink, useLocation } from "react-router-dom";
 import { useContext } from "react";
 import { CartContext } from "../../context/CartContext";
 
-function Header({isSignUp, isSignIn}) {
+function Header({isSignUp, isSignIn, isMenu}) {
     const { cartCount } = useContext(CartContext);
     const location = useLocation();
     
     const isAuthPage =
-        isSignUp || isSignIn ||
+        isSignUp || isSignIn || isMenu ||
         location.pathname === "/signup" ||
-        location.pathname === "/signin";
+        location.pathname === "/signin" ||
+        location.pathname === "/menu";
     return(
         <header className="absolute top-0 left-0 w-full z-50">
             <div className={`flex justify-between items-center mx-auto px-5 py-5 text-lg ${isAuthPage ? "text-[#4C2304]" : "text-white"}`}>

@@ -16,7 +16,6 @@ function Home({addToCart}) {
             <Hero/>
             <ProductList onAddToCart={addToCart} />
             <About/>
-            <ContactForm />
             <Footer />
         
         </div>

@@ -9,6 +9,8 @@ import DashboardLayout from "./components/dashboard/DashboardLayout";
 import Dashboard from './pages/Dashboard';
 import Profile from './pages/Profile';
 import Settings from './pages/Settings';
+import Menu from './pages/menu/Menu';
+import ContactForm from './components/contactForm/ContactForm'
 
 
 function App() {
@@ -16,6 +18,8 @@ function App() {
     return (
         <Routes>
             <Route path="/" element={<Home/>} />
+            <Route path="/menu" element={<Menu />} />
+            <Route path="/contact" element={<ContactForm/>}/>
             
             <Route
                 path="/signup"
