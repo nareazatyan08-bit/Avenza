@@ -73,6 +73,7 @@ return (
         <h2 className="text-2xl font-bakbak text-[#4C2304] mt-5">Contact Us</h2>
         <div className="flex flex-row items-start justify-center gap-8 w-full max-w-4xl">
            <div className="flex flex-col gap-4 w-1/2 mt-5">
+           
                 <input
                     className="rounded-3xl h-10 px-3 w-full bg-[#D3C6B1] text-[#4C2304]"
                     name="name"

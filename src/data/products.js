@@ -107,9 +107,118 @@ const products = {
         favorite: "true",
         isBestseller: false,
         img: '/images/cinnamonLatte.jpg'
-    }
+    },
+    {
+        id: 13,
+        name: "Espresso",
+        price: 800,
+        category: "Hot coffee",
+        favorite: "true",
+        isBestseller: false,
+        img: '/images/espresso.jpg'
+    },
+    {
+        id: 14,
+        name: "Caramel Macchiato",
+        price: 1600,
+        category: "Hot coffee",
+        favorite: "true",
+        isBestseller: false,
+        img: '/images/caramelMachiato.jpg'
+    },
+    {
+        id: 15,
+        name: "Caffè Mocha",
+        price: 1600,
+        category: "Hot coffee",
+        favorite: "true",
+        isBestseller: false,
+        img: '/images/mocha.jpg'
+    },
+    {
+        id: 16,
+        name: "Hot Chocolate",
+        price: 1400,
+        category: "Hot coffee",
+        favorite: "true",
+        isBestseller: false,
+        img: '/images/hotChocolate.jpg'
+    },
+    {
+        id: 17,
+        name: "Raf Coffee",
+        price: 1800,
+        category: "Hot coffee",
+        favorite: "true",
+        isBestseller: false,
+        img: '/images/raf.jpg'
+    },
+    {
+        id: 18,
+        name: "Strawberry Smoothie",
+        price: 1600,
+        category: "Smoothies",
+        favorite: "true",
+        isBestseller: false,
+        img: '/images/strawberry.jpg'
+    },
+    {
+        id: 19,
+        name: "Mango Smoothie",
+        price: 1600,
+        category: "Smoothies",
+        favorite: "true",
+        isBestseller: false,
+        img: '/images/mango.jpg'
+    },
+    {
+        id: 20,
+        name: "Banana Smoothie",
+        price: 1600,
+        category: "Smoothies",
+        favorite: "true",
+        isBestseller: false,
+        img: '/images/banana.jpg'
+    },
+    {
+        id: 21,
+        name: "Blueberry Smoothie",
+        price: 1600,
+        category: "Smoothies",
+        favorite: "true",
+        isBestseller: false,
+        img: '/images/blueberry.jpg'
+    },
+    {
+        id: 22,
+        name: "Raspberry Smoothie",
+        price: 1600,
+        category: "Smoothies",
+        favorite: "true",
+        isBestseller: false,
+        img: '/images/raspberry.jpg'
+    },
+    {
+        id: 23,
+        name: "Tropical Smoothie",
+        price: 1600,
+        category: "Smoothies",
+        favorite: "true",
+        isBestseller: false,
+        img: '/images/tropical.jpg'
+    },
+    {
+        id: 24,
+        name: "Strawberry Banana Smoothie",
+        price: 1600,
+        category: "Smoothies",
+        favorite: "true",
+        isBestseller: false,
+        img: '/images/strawberryBanana.jpg'
+    },
+
 ],
-total: 12
+total: 24
 }
 
 export default products;

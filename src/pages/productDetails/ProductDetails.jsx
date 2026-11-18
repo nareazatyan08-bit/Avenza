@@ -27,7 +27,7 @@ function ProductDetails(){
     return (
     <section className="mx-auto max-w-3xl p-8">
       <Link
-        to="/"
+        to="/menu"
         className="mb-6 inline-block font-baloo2 text-md text-[#4C2304] hover:underline"
       >
         ← Back to Products

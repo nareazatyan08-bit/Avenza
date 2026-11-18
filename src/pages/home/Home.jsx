@@ -6,7 +6,6 @@ import Footer from '../../components/footer/Footer'
 import ProductList from '../../components/productList/ProductList'
 import ContactForm from '../../components/contactForm/ContactForm'
 import About from '../../components/about/About'
-
 function Home({addToCart}) {
     
 
@@ -14,7 +13,7 @@ function Home({addToCart}) {
         
         <div className="min-h-screen">
             <Hero/>
-            <ProductList onAddToCart={addToCart} />
+            <ProductList />
             <About/>
             <Footer />
         

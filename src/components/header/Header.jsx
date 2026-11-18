@@ -27,12 +27,12 @@ function Header({isSignUp, isSignIn, isMenu}) {
                     <NavLink to="/menu" className="hover:underline">Menu</NavLink>
 
                     <a href="#about" className="hover:underline">About</a>
-                    <NavLink
+                    {/* <NavLink
                         to="/dashboard"
                         className="hover:underline"
                         >
                         Dashboard
-                    </NavLink>
+                    </NavLink> */}
 
                     <NavLink className="flex gap-2 cursor-pointer"
                          to="/cart"
