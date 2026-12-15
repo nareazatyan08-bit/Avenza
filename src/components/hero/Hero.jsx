@@ -1,5 +1,6 @@
 import CoffeeHero from "/images/CoffeeHero.jpg";
 import Header from "../header/Header";
+import { NavLink } from "react-router-dom";
 
 
 function Hero(){
@@ -23,8 +24,19 @@ function Hero(){
             </h1>
             <h1 className="relative z-10 text-white text-5xl font-bold text-left ml-20 pt-2.5 font-['Baloo',sans-serif]">Coffee!</h1>
             <h2 className="relative z-10 text-white text-2xl text-left ml-20 pt-2.5 font-['Inria_Serif',serif]">Discover the art of coffee made</h2>
-             <h2 className="relative z-10 text-white text-2xl text-left ml-20 pt-2 font-['Inria_Serif',serif]">with care and love.</h2>
-             <button className="mt-6 ml-22 text-black bg-[#D3C6B1] px-8 py-3 rounded-3xl cursor-pointer hover:scale-110 active:scale-85 transition-all duration-200">Shop now</button>
+             <h2 className="relative z-10 text-white text-2xl text-left ml-20 mb-5 pt-2 font-['Inria_Serif',serif]">with care and love.</h2>
+             <div className="flex items-center gap-6 ml-20">
+             <NavLink
+                to="/menu"
+                className=" ml-20 text-black bg-[#D3C6B1] px-8 py-3
+                rounded-3xl cursor-pointer hover:scale-110 active:scale-85
+                transition-all duration-200"
+                
+            >
+                Shop now
+            </NavLink>
+            <a href="#about" className="hover:underline text-white">About</a>
+            </div>
             </div>
             
         </section>

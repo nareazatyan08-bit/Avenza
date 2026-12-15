@@ -5,7 +5,7 @@ import SignUp from './pages/signInSignUp/SignUp'
 import SignIn from './pages/signInSignUp/SignIn'
 import ProductDetails from './pages/productDetails/ProductDetails'
 import Cart from './pages/cart/Cart'
-import DashboardLayout from "./components/dashboard/DashboardLayout";
+
 import Dashboard from './pages/Dashboard';
 import Profile from './pages/Profile';
 import Settings from './pages/Settings';
@@ -33,7 +33,7 @@ function App() {
             />
             <Route
                 path="/dashboard"
-                element={<DashboardLayout />}
+                // element={<DashboardLayout />}
             >
                 <Route index element={<Dashboard />} />
                 <Route path="profile" element={<Profile />} />

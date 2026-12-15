@@ -20,7 +20,6 @@ function Footer(){
                 </div>
                 <div className="flex ml-130 gap-3">
                     <NavLink to="/menu" className="hover:underline text-black">Shop</NavLink>
-                    <a href="#about" className="text-black hover:underline">About</a>
                     <NavLink to="/contact" className="hover:underline text-black">Contact Us</NavLink>
                    
                 </div>

@@ -26,7 +26,7 @@ function Header({isSignUp, isSignIn, isMenu}) {
                     <NavLink to="/" className="hover:underline">Home</NavLink>
                     <NavLink to="/menu" className="hover:underline">Menu</NavLink>
 
-                    <a href="#about" className="hover:underline">About</a>
+                    
                     {/* <NavLink
                         to="/dashboard"
                         className="hover:underline"
