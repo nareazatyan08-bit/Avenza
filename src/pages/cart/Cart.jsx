@@ -30,7 +30,7 @@ function Cart(){
 
     return(
         <div className="flex gap-10">
-            {cart.map(item => <ProductCard product={item} />)}
+            {cart.map(item => <ProductCard key={item.cartItemId} product={item} />)}
         </div>
     )
 }

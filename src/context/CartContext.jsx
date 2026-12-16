@@ -9,14 +9,18 @@ function CartProvider({ children }) {
   const [cart, setCart] = useState([]);
 
   const addToCart = (product) => {
-    setCart((prev) => [...prev, product]);
+    setCart((prev) => [...prev,
+      {
+        ...product,
+        cartItemId: crypto.randomUUID()
+      }]);
   };
 
   const removeFromCart = (product) => {
     setCart((prev) =>
-      prev.filter(item => item.id !== product.id)
+      prev.filter(item => item.cartItemId !== product.cartItemId)
     );
-  };
+};
 
   const cartCount = cart.length;
 

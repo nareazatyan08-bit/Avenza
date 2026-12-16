@@ -17,9 +17,9 @@ function Dashboard() {
       </div>
       <NavLink
           to="/menu"
-          className=" ml-195 text-black bg-[#D3C6B1] px-8 py-3
-          rounded-3xl "
-          
+          className="ml-195 text-black bg-[#D3C6B1] px-8 py-3
+          rounded-3xl cursor-pointer hover:scale-110 active:scale-85
+                transition-all duration-200"
       >
               Shop now
       </NavLink>

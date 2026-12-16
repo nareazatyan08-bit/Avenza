@@ -32,7 +32,7 @@ function App() {
                 element={<SignIn />}
             />
             <Route
-                path="/dashboard"
+                path="/dashboard" element={<Dashboard />}
                 // element={<DashboardLayout />}
             >
                 <Route index element={<Dashboard />} />

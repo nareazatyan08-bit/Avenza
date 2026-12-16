@@ -1,9 +1,10 @@
 import { useState } from 'react'
 import { NavLink } from 'react-router-dom'
 import Header from '../../components/header/Header'
+import { useNavigate } from 'react-router-dom'
 
 function SignUp() {
-
+    const navigate = useNavigate()
     const [formData, setFormData] = useState({
         name: '',
         email: '',
@@ -76,6 +77,8 @@ function SignUp() {
             password: '',
             confirmPassword: ''
         })
+
+        navigate('/dashboard')
     }
 
     return (
