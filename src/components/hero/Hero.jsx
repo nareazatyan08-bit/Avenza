@@ -2,7 +2,6 @@ import CoffeeHero from "/images/CoffeeHero.jpg";
 import Header from "../header/Header";
 import { NavLink } from "react-router-dom";
 
-
 function Hero(){
     return (
        <section className="relative min-h-screen">

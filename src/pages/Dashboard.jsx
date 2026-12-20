@@ -5,7 +5,7 @@ import Header from "../components/header/Header";
 function Dashboard() {
   return (
     <div className="min-h-screen bg-[#F5EFE6] flex flex-col">
-      <Header isSignUp={true} />
+      <Header isDashboard={true} />
       <main className="flex-1">
       <div className="flex flex-col text-center py-25">
       <h2 className="text-4xl font-bold font-['Baloo',sans-serif] text-[#4C2304]">

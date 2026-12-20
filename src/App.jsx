@@ -7,8 +7,6 @@ import ProductDetails from './pages/productDetails/ProductDetails'
 import Cart from './pages/cart/Cart'
 
 import Dashboard from './pages/Dashboard';
-import Profile from './pages/Profile';
-import Settings from './pages/Settings';
 import Menu from './pages/menu/Menu';
 import ContactForm from './components/contactForm/ContactForm'
 
@@ -33,12 +31,7 @@ function App() {
             />
             <Route
                 path="/dashboard" element={<Dashboard />}
-                // element={<DashboardLayout />}
-            >
-                <Route index element={<Dashboard />} />
-                <Route path="profile" element={<Profile />} />
-                <Route path="settings" element={<Settings />} />
-            </Route>
+            />
             <Route path="/products/:productId" element={<ProductDetails/>} />
             <Route path="/cart" element={<Cart/>}/>
         </Routes>

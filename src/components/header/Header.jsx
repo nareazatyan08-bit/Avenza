@@ -3,15 +3,16 @@ import { NavLink, useLocation } from "react-router-dom";
 import { useContext } from "react";
 import { CartContext } from "../../context/CartContext";
 
-function Header({isSignUp, isSignIn, isMenu}) {
+function Header({isSignUp, isSignIn, isMenu, isDashboard}) {
     const { cartCount } = useContext(CartContext);
     const location = useLocation();
     
     const isAuthPage =
-        isSignUp || isSignIn || isMenu ||
+        isSignUp || isSignIn || isMenu || isDashboard ||
         location.pathname === "/signup" ||
         location.pathname === "/signin" ||
-        location.pathname === "/menu";
+        location.pathname === "/menu" ||
+        location.pathname === "/dashboard";
     return(
         <header className="absolute top-0 left-0 w-full z-50">
             <div className={`flex justify-between items-center mx-auto px-5 py-5 text-lg ${isAuthPage ? "text-[#4C2304]" : "text-white"}`}>
@@ -25,14 +26,6 @@ function Header({isSignUp, isSignIn, isMenu}) {
                 <nav className="flex gap-6">
                     <NavLink to="/" className="hover:underline">Home</NavLink>
                     <NavLink to="/menu" className="hover:underline">Menu</NavLink>
-
-                    
-                    {/* <NavLink
-                        to="/dashboard"
-                        className="hover:underline"
-                        >
-                        Dashboard
-                    </NavLink> */}
 
                     <NavLink className="flex gap-2 cursor-pointer"
                          to="/cart"
