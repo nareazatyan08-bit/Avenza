@@ -19,7 +19,7 @@ function Cart(){
         </p>
 
         <Link
-          to="/"
+          to="/menu"
           className="mt-6 inline-block rounded-3xl bg-[#4C2304] px-5 py-3 text-[#D3C6B1] hover:"
         >
           Continue Shopping

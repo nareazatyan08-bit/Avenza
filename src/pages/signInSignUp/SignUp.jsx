@@ -84,7 +84,7 @@ function SignUp() {
     return (
         
         <div className="min-h-screen bg-[#F5EFE6] flex items-center justify-center px-4 py-5">
-            <Header isSignUp={true} />
+            <Header/>
             <form
                 onSubmit={handleSubmit}
                 className="bg-white w-full max-w-xl p-8 md:p-12 rounded-3xl shadow-xl flex flex-col gap-5"

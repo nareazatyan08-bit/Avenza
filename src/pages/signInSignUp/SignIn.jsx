@@ -62,7 +62,7 @@ function SignIn() {
 
     return (
         <div className="min-h-screen bg-[#F5EFE6] flex items-center justify-center px-4 py-12">
-        <Header isSignIn={true} />
+        <Header/>
             <form
                 onSubmit={handleSubmit}
                 className="bg-white w-full max-w-xl p-8 md:p-12 rounded-3xl shadow-xl flex flex-col gap-5"

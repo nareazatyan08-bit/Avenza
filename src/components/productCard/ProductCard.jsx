@@ -1,6 +1,7 @@
 import {Link, useLocation} from 'react-router-dom'
 import { useContext } from "react";
 import { CartContext } from "../../context/CartContext";
+
 function ProductCard({product}){
     const location = useLocation()
     const {addToCart, removeFromCart} = useContext(CartContext);
@@ -8,10 +9,13 @@ function ProductCard({product}){
 
 
     return(
+
         <Link
             to={`/products/${product.id}`}
         >
+            
         <div className={`bg-[#D3C6B1] w-86 h-108 shadow-md hover:-translate-y-2 transition-transform duration-300 hover:shadow-xl  ${product.id == 1 ? 'rounded-tl-3xl' : product.id == 4 ? 'rounded-tr-3xl' : ''}`}>
+            
             <img
     src={product.img}
     alt={product.name}
